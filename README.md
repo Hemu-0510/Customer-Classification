@@ -52,6 +52,6 @@ The model is evaluated using:
 This project demonstrates how Logistic Regression can be used for customer classification and churn prediction. It helps identify customers who may leave a telecom company and supports businesses in improving customer satisfaction and retention.
 
 ## Author
-Hemalatha M.
+Hemalatha M
 
 
